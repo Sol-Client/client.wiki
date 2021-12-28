@@ -1,1 +1,1 @@
-Welcome to the Sol-Client wiki!
+Welcome to the Sol Client wiki!
