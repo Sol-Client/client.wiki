@@ -1,1 +1,1 @@
-Sol Client uses the Badlion API for this. If a server supports Badlion timers, it will automatically work. See https://github.com/BadlionClient/BadlionClientTimerAPI,
+Sol Client uses the Badlion API for this. If a server supports Badlion timers, it will automatically work. See https://github.com/BadlionClient/BadlionClientTimerAPI.
