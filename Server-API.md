@@ -20,6 +20,16 @@ Messages have this layout:
 }
 ```
 
+## Dectection
+A packet on channel "REGISTER" will be sent with our channel ID if the server sends a register packet containing it. Here is how to detect it in Bukkit:
+```java
+@EventHandler
+public void onChannelRegistration(PlayerRegisterChannelEvent event) {
+    if (event.getChannel().equals(SOL_CLIENT_API))
+        // the world is your oyster yet again!
+}
+```
+This would be a good time to block mods!
 
 ## Mod Blocking
 ```json
